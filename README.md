@@ -66,6 +66,7 @@ Without this tolerance, even cases like the one below would be marked as a failu
 "validation_reason": "Mismatch in 'value': expected='0.23389496666471427' vs engine='0.23389496666471424';"
 }
 ```
+The traceability matrix mapping every PK parameter to its test case is in [TraceabilityMatrix/traceability-matrix.md](./TraceabilityMatrix/traceability-matrix.md).
 
 
 

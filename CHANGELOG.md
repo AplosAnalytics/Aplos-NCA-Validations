@@ -1,5 +1,11 @@
 # Change Log
 
+## Traceability Matrix
+
+- **16 December 2026** — Traceability matrix added to the repository
+  (`TraceabilityMatrix/traceability-matrix.md`). Future revisions will be committed here and noted in this
+  change log; git commit history serves as the detailed revision record.
+
 ## Version 3.101
 
 Calculation Engines:
